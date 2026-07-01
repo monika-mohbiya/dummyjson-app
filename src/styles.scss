@@ -1,0 +1,47 @@
+/* You can add global styles to this file, and also import other style files */
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+@import "../node_modules/material-icons/iconfont/material-icons.css";
+@import './../node_modules/bootstrap/dist/css/bootstrap.min.css';
+
+
+
+// @media (min-width: 1200px) {
+
+//     section .content h1,
+//     section .content h2 {
+//         font-size: 4rem;
+//         line-height: 4rem;
+//     }
+// }
+
+.font-400 {
+    font-weight: 400;
+}
+
+.shadow-btn {
+    // background-color: #c9c3ff;
+    border: 2px solid #1f1f1f;
+    // border-radius: 15px;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #000;
+    box-shadow: 3px 2px 0px #1f1f1f;
+    transition: all 0.2s ease;
+    font-family: sans-serif;
+}
+
+.shadow-btn:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 3px 3px 0px #1f1f1f;
+}
+
+.mat-mdc-button-persistent-ripple {
+    display: none !important;
+}
+
+// .mat-mdc-button {
+//     --mdc-text-button-hover-state-layer-opacity: 0 !important;
+//     --mdc-text-button-focus-state-layer-opacity: 0 !important;
+//     --mdc-text-button-pressed-state-layer-opacity: 0 !important;
+// }

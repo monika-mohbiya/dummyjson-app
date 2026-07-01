@@ -1,0 +1,82 @@
+<div class="container">
+    <div class="text-end"> <button mat-button
+            class="border rounded px-3 py-2 d-flex align-items-center wishlist-btn bg-dark  "
+            (click)="routeNav('wishlist')">
+            <mat-icon class="text-white">arrow_back</mat-icon>
+            <span class="text-white"> Back</span>
+        </button></div>
+    <div class="text-center">
+        @if(product?.images?.length){
+        <img [src]="product.images[0]" alt="{{ product.title }}" class="img-fluid" />
+        }
+    </div>
+
+    <div class="row">
+        <div class="col-md-2 titleTxt">Product Name</div>
+        <div class="col-md-10 titleGetTxt">
+
+            @if(product){
+            @if(product.tags?.length){
+            {{ product.tags[1] }}
+            }
+            }
+
+
+
+
+        </div>
+
+        <div class="col-md-2 titleTxt">Description</div>
+        <div class="col-md-10 titleGetTxt">
+            {{product.description}}
+        </div>
+
+        <div class="col-md-2 titleTxt">Availability Status</div>
+        <div class="col-md-10 titleGetTxt">
+            {{product.availabilityStatus}}
+        </div>
+
+        <div class="col-md-2 titleTxt">Brand</div>
+        <div class="col-md-10 titleGetTxt">
+
+            {{product.brand}}
+
+        </div>
+
+        <div class="col-md-2 titleTxt">Dimensions</div>
+        <div class="col-md-10 titleGetTxt">
+
+            {{product.dimensions}}
+
+        </div>
+
+        <div class="col-md-2 titleTxt">Price</div>
+        <div class="col-md-10 titleGetTxt">
+
+            {{product.price}}
+
+        </div>
+
+        <div class="col-md-2 titleTxt">Return Policy</div>
+        <div class="col-md-10 titleGetTxt">
+
+            {{product.returnPolicy}}
+
+        </div>
+
+        <div class="col-md-2 titleTxt">Warranty Information</div>
+        <div class="col-md-10 titleGetTxt">
+
+            {{product.warrantyInformation}}
+
+        </div>
+
+        <div class="col-md-2 titleTxt">Weight</div>
+        <div class="col-md-10 titleGetTxt">
+
+            {{product.weight}}
+
+        </div>
+
+    </div>
+</div>

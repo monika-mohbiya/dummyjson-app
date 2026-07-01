@@ -1,0 +1,35 @@
+.loader-wrapper {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    width: 100vw;
+    height: 100vh;
+
+    background: rgba(255, 255, 255, 0.95);
+    z-index: 99999;
+}
+
+.loader {
+    width: 70px;
+    height: 70px;
+    border: 7px solid #e5e5e5;
+    border-top: 7px solid #0d6efd;
+    border-radius: 50%;
+    animation: spin .8s linear infinite;
+}
+
+.loaderset {
+    position: relative;
+    left: 80px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

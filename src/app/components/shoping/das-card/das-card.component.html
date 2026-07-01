@@ -1,0 +1,99 @@
+<div class=" product-page">
+    <!-- {{products | json}} -->
+
+    <div class="top-bar d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 mb-3 mt-2 p-2">
+
+        <!-- Wishlist -->
+        <button mat-button class="border rounded px-3 py-2 d-flex align-items-center wishlist-btn"
+            (click)="routeNav('wishlist')">
+
+            Wishlist
+            <mat-icon class="heart-icon ms-1">favorite</mat-icon>
+            <span class="ms-1">{{ wishlistCount() }}</span>
+
+        </button>
+
+        <!-- Search -->
+        <div class="input-group search-box">
+            <input type="text" #searchBox class="form-control" placeholder="Search product"
+                (input)="searchProduct(searchBox.value)">
+
+            <button class="btn btn-dark" (click)="searchProduct(searchBox.value)">
+                <mat-icon>search</mat-icon>
+            </button>
+        </div>
+
+    </div>
+    <div class="products-scroll">
+
+        <div class="row justify-content-center">
+            @for(product of paginatedProducts(); track product.id){
+
+            <mat-card class="col-xl-2 col-lg-3 col-md-4 col-sm-4 col-xs-4 m-3 p-0 product-card">
+
+                <app-commoncard [data]="product">
+
+                    <!-- Product Image -->
+                    <div card-img class="product-image">
+
+                        <span class="discount">
+                            {{product.discountPercentage}}% OFF
+                        </span>
+
+                        <span class="rating">
+                            ⭐ {{product.rating}}
+                        </span>
+
+                        <img [src]="product.images[0]" [alt]="product.title" class="img-fluid">
+
+                    </div>
+
+                    <!-- Category / Title -->
+                    <div card-title>
+
+                        <div class="category">
+                            {{product.category}}
+                        </div>
+
+                        <div class="title">
+                            {{product.title}}
+                        </div>
+
+                        <div class="price">
+                            ₹{{product.price}}
+                        </div>
+
+                    </div>
+
+                    <!-- Description -->
+                    <div card-body>
+
+                        <p class="description">
+                            {{product.description}}
+                        </p>
+
+                    </div>
+
+
+                    <div card-btn class="d-flex justify-content-between gap-2">
+
+                        <button class="btn-cart flex-fill" (click)="addCart(product)">
+                            🛒 Add to Cart
+                        </button>
+
+                        <button class="btn-view flex-fill" (click)="routeNav1(product.id)">
+                            View
+                        </button>
+
+                    </div>
+                </app-commoncard>
+
+            </mat-card>
+
+            }
+        </div>
+    </div>
+    <mat-paginator [length]="length" [pageSize]="pageSize" [pageIndex]="pageIndex" [pageSizeOptions]="[4,8,12,16]"
+        (page)="onPageChange($event)" showFirstLastButtons>
+    </mat-paginator>
+</div>

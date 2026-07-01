@@ -1,0 +1,22 @@
+<!-- <div class="card product-card">
+    <ng-content select="[card-img]"></ng-content>
+    <h4><ng-content select="[card-title]"></ng-content></h4>
+    <div class="body">
+        <ng-content select="[card-body]"></ng-content>
+        <div class="d-flex justify-content-between">
+            <ng-content select="[card-btn]"></ng-content>
+        </div>
+    </div>
+</div> -->
+<div class="card product-card h-100">
+    <ng-content select="[card-img]"></ng-content>
+
+    <div class="card-body">
+        <ng-content select="[card-title]"></ng-content>
+        <ng-content select="[card-body]"></ng-content>
+
+        <div class="mt-3 d-flex gap-2">
+            <ng-content select="[card-btn]"></ng-content>
+        </div>
+    </div>
+</div>

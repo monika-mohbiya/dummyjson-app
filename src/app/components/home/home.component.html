@@ -1,0 +1,293 @@
+<!-- <p>home works!</p>
+<h1>NgRx Counter</h1>
+
+<h2>Count: {{ count() }}</h2>
+
+<button (click)="increment()">
+    Increment
+</button>
+
+<button (click)="decrement()">
+    Decrement
+</button>
+
+<button (click)="reset()">
+    Reset
+</button>
+
+<button (click)="addValue()">
+    Add 5
+</button> -->
+<div class="">
+
+    <section class="no-down-breeze shdw-section ps-2 pe-2 ps-sm-4 pe-sm-4">
+        <div class="content blue-shadow">
+            <h1 class="fw-bold ">Free Fake REST API for Placeholder JSON Data
+                <div class=""> <span class="heading-star"></span></div>
+            </h1>
+
+            <h5 class="fw-bold"> Develop, Build, Test.</h5>
+            <p class="">
+                Get instant dummy JSON data for your frontend with DummyJSON Server — no backend
+                setup
+                needed!
+                JSONdata converter
+            </p>
+            <!-- <div class="pt-5 pb-5">
+           
+        </div> -->
+            <div class="gap-3 d-flex btns-container justify-content-start">
+                <button href="https://github.com/your-repo-name" target="_blank"
+                    class="btn btn-outline-dark rounded shadow-btn bg-view">
+                    View on GitHub
+                </button>
+                <button class="shadow-btn rounded">Read Docs</button>
+            </div>
+            <div class="pt-2 fs-6">
+                serving over <span class="fw-bold">500 million</span> request monthly!
+            </div>
+
+        </div>
+        <div class="image">
+            <img src="https://dummyjson.com/public/img/hero-image.svg" alt="" class=" ">
+        </div>
+    </section>
+    <section class="no-down-breeze shdw-section ps-2 pe-2 ps-sm-4 pe-sm-4">
+        <div class="content pink-shadow">
+            <h1 class="fw-bold pt-5">
+                <span class="heading-star2"></span>
+                Say Goodbye to Boring Placeholder Text!
+            </h1>
+
+
+            <div class="pt-5 pb-5">
+                <h5 class="font-400">Say goodbye to Lorem Ipsum! DummyJSON brings real JSON data to your frontend,
+                    letting
+                    you focus on development while we take care of data serving.</h5>
+            </div>
+            <div class="gap-3 d-flex">
+
+                <button class="shadow-btn rounded light-pinck">Try it now?</button>
+            </div>
+
+        </div>
+        <div class=" image">
+            <img src="https://dummyjson.com/public/img/lorem-placeholder.svg" alt="" class="">
+        </div>
+    </section>
+    <section class="no-down-breeze shdw-section ps-2 pe-2 ps-sm-4 pe-sm-4">
+        <div class="content ">
+            <h1 class="fw-bold pt-5">
+                Ready-to-Use Resources for Your Projects<span class="heading-star"></span>
+            </h1>
+
+
+            <div class="pt-5 pb-5">
+                <h5 class="font-400">
+                    Instantly access over 10 diverse datasets with our JSON Placeholder Data, speeding up frontend
+                    development and creating dynamic prototypes without backend hassles.
+                </h5>
+            </div>
+            <div class="gap-3 d-flex">
+
+                <button class="shadow-btn rounded bg-view">View more</button>
+            </div>
+
+        </div>
+        <div class=" image">
+            <img src="https://dummyjson.com/public/img/multiple-options.svg" alt="" class="">
+        </div>
+
+
+    </section>
+    <section class="no-down-breeze shdw-section ps-2 pe-2 ps-sm-4 pe-sm-4">
+        <div class="content">
+            <h1 class="fw-bold pt-5">
+                <span class="heading-star2"></span>
+                Placeholder Images? No Problem!
+            </h1>
+
+
+            <div class="pt-5 pb-5">
+                <h5 class="font-400">Need images on the fly? DummyJSON Server creates dynamic placeholders instantly, no
+                    more image hunting or complex setups. Just add the URL and you're good to go!</h5>
+            </div>
+            <div class="gap-3 d-flex">
+
+                <button class="shadow-btn rounded light-pinck">Try it now?</button>
+            </div>
+
+        </div>
+        <div class=" image">
+            <img src="https://dummyjson.com/public/img/placeholder-image.svg" alt="" class="">
+        </div>
+
+
+    </section>
+    <!-- <section class="no-down-breeze "> -->
+    <div class="p-4 ps-2 pe-2 ps-sm-4 pe-sm-4">
+        <div class="content">
+            <h1 class="bold pt-5">Top Resources:</h1>
+            <div class="">Access real-life data, fully organized and ready to use, all in one place. </div>
+        </div>
+        <div class="row g-4">
+            @for(card of listCards; track card.item) {
+
+            <div class="col-md-6">
+                <div class="cardbox" [ngStyle]="{'background-color': card.color}">
+
+                    <div class="d-flex align-items-center h-100">
+
+                        <!-- Icon -->
+                        <div class="icon-box">
+                            <mat-icon class="cardsicon">{{card.icon}}</mat-icon>
+                        </div>
+
+                        <!-- Text -->
+                        <div class="flex-grow-1 ms-3">
+                            <h2 class="m-0 fw-bold">{{card.item}}</h2>
+                            <p class="m-0 mt-1">{{card.link}}</p>
+                        </div>
+
+                        <!-- Arrow -->
+                        <div class="arrow-box">
+                            <mat-icon>north_east</mat-icon>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+            }
+        </div>
+    </div>
+    <!-- </section> -->
+
+    <section class=" ps-2 pe-2 ps-sm-4 pe-sm-4">
+        <div class="content ">
+            <div class="text-center">
+                <h1 class="fw-bold pt-5 ">
+                    <span class="heading-star2"></span>
+                    Try it yourself!
+                </h1>
+            </div>
+            <div class="pt-2 pb-2 text-center">
+                <h5 class="font-400">Use the dropdown to get results for different resources.</h5>
+            </div>
+
+            <div class="d-flex justify-content-center ">
+                <div class="fw-italin border rounded p-1 bg-try  h-50 ">
+                    <h4 class="fw-normal">fetch(`https://dummyjson.com/
+
+
+                        <mat-form-field appearance="outline" class="resource-field">
+                            <mat-select [(value)]="selected" placeholder="RESOURCE">
+                                <mat-option value="RESOURCE">RESOURCE</mat-option>
+                                <mat-option value="products">products</mat-option>
+                                <mat-option value="carts">carts</mat-option>
+                                <mat-option value="users">users</mat-option>
+                                <mat-option value="posts">posts</mat-option>
+                                <mat-option value="comments">comments</mat-option>
+                                <mat-option value="quotes">quotes</mat-option>
+                                <mat-option value="recipes">recipes</mat-option>
+                                <mat-option value="todos">todos</mat-option>
+                            </mat-select>
+
+                        </mat-form-field>
+
+
+
+                        `)
+                    </h4>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center">
+                <div class="border rounded bg-dark blackbox p-2  json-code text-white">
+                    <pre><code>
+&#123;
+  "💬": "🤔"
+&#125;
+</code></pre>
+                </div>
+            </div>
+
+
+            <div class="text-center pt-3"> <button class="shadow-btn border border-dark rounded light-pinck">View
+                    Docs</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="no-down-breeze top-breeze-alt d-flex justify-content-center ps-2 pe-2 ps-sm-4 pe-sm-4">
+        <div class="content">
+            <h1 class="fw-bold pt-5 text-center">
+                <span class="heading-star me-2"></span>Custom Response
+            </h1>
+
+
+            <div class="pt-2 pb-2 text-center">
+                <div class="">
+                    <h5 class="font-400">
+                        <div> Need a REST API for custom JSON data?</div>
+                        <div class=""> Enter a response body below and click "Generate Now" to get your custom API URL.
+                        </div>
+                    </h5>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center">
+
+                <div class="border rounded bg-dark blackbox-half p-2  json-code text-white">
+                    <div class="req-body-helper d-flex justify-content-between flex-wrap">
+                        <div class=""> <span class="opacity-25">// "response" body, what you expect from your custom
+                                API</span></div>
+
+                        <div class="">
+                            <button class="prettify-btn border rounded ms-2  ">
+                                Prettify <img src="data:image/svg+xml;utf8,&lt;svg class='w-6 h-6 text-gray-800 dark:text-white' aria-hidden='true' xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='%23000000' viewBox='0 0 24 24'&gt;
+            &lt;path fill-rule='evenodd' d='M9 2.221V7H4.221a2 2 0 0 1 .365-.5L8.5 2.586A2 2 0 0 1 9 2.22ZM11 2v5a2 2 0 0 1-2 2H4v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2h-7ZM8 16a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2H9a1 1 0 0 1-1-1Zm1-5a1 1 0 1 0 0 2h6a1 1 0 1 0 0-2H9Z' clip-rule='evenodd'/&gt;
+            &lt;/svg&gt;" alt="">
+                            </button>
+                        </div>
+                    </div>
+                    <pre><code>
+&#123;
+ <span class="json-key"> "foo"</span>:<span class="json-code"> "bar"</span>
+&#125;
+</code></pre>
+                </div>
+            </div>
+            <div class="text-center   m-4 ms-0">
+                <span class="border bg-lightgray text-lightgray rounded p-2 ">
+                    https://dummyjson.com/c/abcd-1234</span>
+            </div>
+            <div class="gap-3 d-flex pt-3 d-flex justify-content-center pb-3">
+
+                <button class="shadow-btn rounded bg-view">Generate now</button>
+                <button class="shadow-btn rounded bg-view">More info</button>
+            </div>
+
+        </div>
+    </section>
+    <section class="no-down-breeze top-breeze-alt d-flex justify-content-center ps-2 pe-2 ps-sm-4 pe-sm-4">
+        <div class="content">
+            <h1 class="bold pt-5">
+                <span class="heading-star2"></span>
+                Thank you!
+            </h1>
+
+
+            <div class="pt-5 ">
+                <h5 class="font-400">Thank you for being a part of the DummyJSON community. If you have not already,
+                </h5>
+            </div>
+            <div class="gap-3 d-flex pt-3">
+
+                <button class="shadow-btn rounded light-pinck w-100">By me a coffee <img
+                        src="https://dummyjson.com/public/img/icons/coffee.svg" alt="" class="coffy-btn"></button>
+            </div>
+            <div class="pt-2 pb-2 text-pink">And give DummyJSON star on GitHub! </div>
+        </div>
+    </section>
+</div>
